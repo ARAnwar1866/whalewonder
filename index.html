@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhaleWisdom App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <h1>🐋 WhaleWisdom</h1>
+    </header>
+
+    <main>
+        <!-- Search Bar -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search stock or fund">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <!-- Popular Stocks Section -->
+        <div class="popular-section">
+            <h2>Popular Stocks</h2>
+            <ul id="popularStocksList"></ul>
+        </div>
+
+        <!-- Search Results -->
+        <div id="results"></div>
+
+        <!-- Favorites Section -->
+        <h2>Favorites</h2>
+        <ul id="favoritesList"></ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
